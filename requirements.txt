@@ -1,0 +1,28 @@
+# Core RAG stack
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-chroma==0.1.3
+langchain-groq==0.1.9
+
+# Local embeddings (no API key needed)
+sentence-transformers==3.0.1
+
+# Vector store
+chromadb==0.5.3
+
+# PDF ingestion
+pymupdf==1.24.9
+pdfplumber==0.11.4
+
+# API
+fastapi==0.112.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.8.2
+tiktoken==0.7.0
+
+# UI
+streamlit==1.37.1
